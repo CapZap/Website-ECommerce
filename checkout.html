@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale =1.0">
+    <title>Ecommerce Furniture</title>
+    <script src="https://kit.fontawesome.com/595a94db9d.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="shop.html">產品</a></li>
+                <li><a href="about.html">關於我們</a></li>
+                <li><a href="contact.html">支援中心</a></li>
+                <li id="lg-bag"><a class ="active" href="checkout.html"><i class="fa-solid fa-shopping-cart"></i></a></li>
+                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+        </div>
+        
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-shopping-cart"></i></a>
+            <button id="bar"><i class="fas fa-outdent"></i></button>
+        </div>
+    </section>
+
+
+    <section id="page-header" class="cart-header">
+            <h2>#FollowUs</h2>
+            <p>Learn about our new arrivals and policies!</p>
+    </section>
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>Image</td>
+                    <td>Product</td>
+                    <td>Price</td>
+                    <td>Quantity</td>
+                    <td>Subtotal</td>
+                    <td>Remove</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="img/products/f3.png" alt=""></td>
+                    <td>Green Sofa</td>
+                    <td>$118.99</td>
+                    <td><input type="number"value ="1"></td>
+                    <td>$118.99</td>
+                    <td><a href="#"><i class="fa-solid fa-xmark"></i></a></td>
+                </tr>
+                <tr>
+                    <td><img src="img/products/f4.png" alt=""></td>
+                    <td>Green Sofa</td>
+                    <td>$118.99</td>
+                    <td><input type="number"value ="1"></td>
+                    <td>$118.99</td>
+                    <td><a href="#"><i class="fa-solid fa-xmark"></i></a></td>
+                </tr>
+                <tr>
+                    <td><img src="img/products/f6.png" alt=""></td>
+                    <td>Green Sofa</td>
+                    <td>$118.99</td>
+                    <td><input type="number"value ="1"></td>
+                    <td>$118.99</td>
+                    <td><a href="#"><i class="fa-solid fa-xmark"></i></a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="cart-add" class="section-p1">
+        <div id="coupon">
+            <h3>Apply Coupon</h3>
+            <div>
+                <input type="text" placeholder="Enter Your Coupon Code">
+                <button class="normal">Apply</button>
+            </div>
+        </div>
+        <div id="subtotal">
+            <h3>Cart Totals</h3>
+            <table>
+                <tr>
+                    <td>Cart Subtotal</td>
+                    <td>$335</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td><strong>Total</strong></td>
+                    <td><strong>$335</strong></td>
+                </tr>
+            </table>
+            <button class="normal">Proceed To Checkout</button>
+        </div>
+    </section>
+
+
+
+    <footer class="section-p1">
+        <div class="col">
+            <img src="img/logo.png" class="logo" alt="">
+            <h4>聯絡方式</h4>
+            <p><strong>地址:</strong> 123 ABC Street, Hong Kong</p>
+            <p><strong>電話號碼:</strong> +842 1234 5678</p>
+            <p><strong>營業時間:</strong> 09:00 - 18:00, 週一至週五</p>
+            <div class="Follow">
+                <h4>關注我們</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist></a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p> Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+
+        </div>
+        <div class="copyright">
+            <p>Update Date For Policy</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
